@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**potae0410n-tech/potae0410n-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Narongsak Thabwong (Potae)
 
-Here are some ideas to get you started:
+👁️ Full-Stack Developer | 💻 IT Student  
+🌍 Thailand, Nakhon Ratchasima  
+🎓 Buriram Rajabhat University  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+### 🚀 Techs & Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,php,html,css&perline=7" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=react,vite,nodejs,tailwind,jquery&perline=5" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,prisma,sqlite&perline=4" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&perline=5" />
+</p>
+
+</div>
